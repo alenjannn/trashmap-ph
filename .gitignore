@@ -31,8 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
-.env.local
 # but DO commit shared templates so new contributors / Vercel imports work
 !.env.example
 !.env*.example
@@ -51,3 +49,4 @@ LGU\ DASHBOARD.png
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
